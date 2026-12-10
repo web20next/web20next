@@ -1,0 +1,23 @@
+{
+  "$schema": "../schemas/site.schema.json",
+  "name": "Felix",
+  "url": "https://morefu.de/",
+  "description": "在培训和直播行业打工，没学过代码，玩 AI 不亦乐乎；关注现行教育的演变与讨论。",
+  "author": "Felix",
+  "tags": ["教育", "AI实践", "公民开发者", "个人笔记"],
+  "rss": "https://morefu.de/rss.xml",
+  "works": [
+    {
+      "title": "言序 · Logos（iOS/iPadOS 离线语音键盘）",
+      "url": "https://github.com/fullinbal-dot/yanxu-keyboard"
+    },
+    {
+      "title": "小米副屏（USB 安卓手机变 Mac 竖屏副屏）",
+      "url": "https://github.com/fullinbal-dot/XiaomiSecondScreen"
+    },
+    {
+      "title": "教育人口与退休潮 · 在校人数折线图",
+      "url": "https://morefu.de/enrollment-chart/index.html"
+    }
+  ]
+}

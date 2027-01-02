@@ -1,0 +1,26 @@
+{
+  "$schema": "../schemas/site.schema.json",
+  "name": "十八线摄影师",
+  "url": "https://18xianlab.com/",
+  "description": "尝试用代码还原消失的世界。",
+  "tags": [
+    "历史影像",
+    "AI 辅助创作",
+    "三维渲染"
+  ],
+  "rss": "https://18xianlab.com/rss.xml",
+  "works": [
+    {
+      "title": "四千年前的上海",
+      "url": "https://18xianlab.com/works/guangfulin/"
+    },
+    {
+      "title": "河南的年",
+      "url": "https://18xianlab.com/works/henan-new-year/"
+    },
+    {
+      "title": "东京梦华录·一夜千年",
+      "url": "https://18xianlab.com/works/dongjing/"
+    }
+  ]
+}
